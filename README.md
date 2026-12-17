@@ -2,7 +2,9 @@
 # Unlock Modem ZX297520V3 (Rabit CPE XR)
 Unlock step by step for ZX297520V3-Based Devices
 Modem used for this steps is **Rabit CPE XR** with Firmware version **AP100LSW1.0_BC_RABIT_SL_V01.01.02P42U28_02**
+
 **=Do With Your Own Risk=**
+
 Preparation:
  - SIM Cards for testing
  - Writedown your current IMEI, just to be safe
@@ -17,12 +19,11 @@ Steps :
 >Debug Mode 2 http://192.168.100.1/goform/goform_set_cmd_process?goformId=SET_DEVICE_MODE&debug_enable=2
 > 
 >Debug Mode 1 http://192.168.100.1/goform/goform_set_cmd_process?goformId=SET_DEVICE_MODE&debug_enable=1
-4. Access this address for reboot the device http://192.168.100.1/goform/goform_set_cmd_process?goformId=REBOOT_DEVICE
-5. After the device reboot, switch to tab https://cwithw.github.io/zxic_suanhao/gaichuan.html
+5. Access this address for reboot the device http://192.168.100.1/goform/goform_set_cmd_process?goformId=REBOOT_DEVICE
+6. After the device reboot, switch to tab https://cwithw.github.io/zxic_suanhao/gaichuan.html
 ><img width="926" height="316" alt="Screenshot from 2026-12-17 11-05-18" src="https://github.com/user-attachments/assets/d5ef7bec-1c3f-4f30-bb93-4f64acd7b2af" />
 
-6. Enter your target IMEI (IMEI you prepare before hand)
-7. And Proceed
+7. Enter your target IMEI (IMEI you prepare before hand) and Proceed
 
 F.A.Q
 
